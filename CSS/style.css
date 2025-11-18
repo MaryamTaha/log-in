@@ -1,0 +1,30 @@
+.bb{
+    background-color: #24353f !important;
+    color: white !important;
+}
+body{
+    background-color: #24353f;
+}
+
+.group{
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.group h1 {
+    color: #17a2b8;
+}
+input::placeholder {
+    color: white !important;
+}
+.form-control:focus {
+  border-color: #80bdff;
+}
+input:focus{
+    box-shadow: 0 0 0 0 transparent !important;
+}
+#reqMesg {
+    color: red;
+}
+.navbar{
+  background-color: #24353f !important;   
+   box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}

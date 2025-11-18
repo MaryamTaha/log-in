@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+  </head>
+  <body>
+    <section>
+      <main>
+        <nav
+          class="navbar navbar-expand-lg bg-body-tertiary"
+          style="padding: 15px 30px"
+        >
+          <div class="container-fluid">
+            <!-- مسافة من الشمال -->
+            <a class="navbar-brand display-4 fw-bolder ms-3" href="#"
+              >Smart Log</a
+            >
+
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <!-- زرار اللوج آوت مع مسافة يمين -->
+                <li class="nav-item me-3">
+                  <button
+                    id="logoutBtn"
+                    class="btn btn-outline-warning text-white fw-light d-sm-block ms-3 mt-2"
+                    type="button"
+                  >
+                    Log Out
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+
+        <!-- الكونتينر في النص ومش لازق في الناف -->
+        <div
+          class="d-flex text-center align-items-center justify-content-center"
+          style="min-height: 80vh"
+        >
+          <div class="group w-75 p-5">
+            <h1 id="userName">Welcome User</h1>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/wel.js"></script>
+  </body>
+</html>
